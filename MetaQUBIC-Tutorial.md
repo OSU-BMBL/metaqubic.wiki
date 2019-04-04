@@ -1,4 +1,3 @@
-# MetaQUBIC: a computational pipeline for gene-level functional profiling of metagenome and metatranscriptome 
 **Anjun Ma, Minxuan Sun, Adam Mcdermaid, Bingqiang Liu, Qin Ma**
 
 **Version: 1.0.0     Dec/03/2018**
