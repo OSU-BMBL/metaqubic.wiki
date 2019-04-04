@@ -1,13 +1,9 @@
----
-title: "Supplementary Tutorial"
-author: "Anjun Ma, Minxuan Sun, Adam Mcdermaid, Bingqiang Liu, Qin Ma"
-date: "Version: 1.0.0     Dec/03/2018"
-output:
-  html_document: default
----
-***
+# MetaQUBIC: a computational pipeline for gene-level functional profiling of metagenome and metatranscriptome 
+**Anjun Ma, Minxuan Sun, Adam Mcdermaid, Bingqiang Liu, Qin Ma**
 
-## Content
+**Version: 1.0.0     Dec/03/2018**
+***
+### Content
 - [1. Introduction and installation]
     + [1.1 Environment]
     + [1.2 Installation]
